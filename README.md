@@ -22,11 +22,12 @@ Analista de testes com 11 anos de experiência, parte em sistemas do setor finan
 
 - **Testes integrados e E2E: valido o fluxo completo da comunicação via API (REST, SOAP, XML e ISO, com Postman)**
 - **Análise de requisitos e histórias de usuário**, com cenários de teste claros e rastreáveis
+- **Visão de produto:** avalio o impacto das falhas no usuário e no negócio, priorizo os testes por risco e questiono regras ainda no refinamento
+- **Design e usabilidade:** verifico se o fluxo é claro, se as mensagens de erro orientam o usuário e se as telas seguem o mesmo padrão
 - **Testes funcionais e não funcionais, de regressão e confirmação de defeitos**
 - **Suporte de Infra ao time de QAs: subida e liberação de versão (Jenkins), problemas de ambiente, banco e dúvidas negociais**
-- **Scrum:** participo de todos os ritos, da refinamento de HUs à retrospectiva
+- **Scrum:** participo de todos os ritos, do refinamento de HUs à retrospectiva
 - **Treinamento:** cerca de 16 pessoas (QAs e desenvolvedores) na área de qualidade e também negocial do sistema
-
 
 ---
 
