@@ -1,6 +1,6 @@
 # Olá, eu sou William Rocha 👋
 
-**QA | Testes de API e integração | liderança de testes e Caminho para SDET**
+**QA | Testes de API e integração | Liderança de testes | Caminho para SDET**
 
 Analista de testes com 11 anos de experiência, parte em sistemas do setor financeiro. Gosto de entender o negócio a fundo, testar o que realmente pode dar errado e entregar com prazo apertado sem abrir mão da qualidade.
 
@@ -20,12 +20,12 @@ Analista de testes com 11 anos de experiência, parte em sistemas do setor finan
 
 ## 💼 Sobre minha atuação
 
-- **Testes integrados e E2E: valido o fluxo completo da comunicação via API (REST, SOAP, XML e ISO, com Postman)**
+- **Testes integrados e E2E:** valido o fluxo completo da comunicação via API (REST, SOAP, XML e ISO, com Postman)
 - **Análise de requisitos e histórias de usuário**, com cenários de teste claros e rastreáveis
 - **Visão de produto:** avalio o impacto das falhas no usuário e no negócio, priorizo os testes por risco e questiono regras ainda no refinamento
 - **Design e usabilidade:** verifico se o fluxo é claro, se as mensagens de erro orientam o usuário e se as telas seguem o mesmo padrão
 - **Testes funcionais e não funcionais, de regressão e confirmação de defeitos**
-- **Suporte de Infra ao time de QAs: subida e liberação de versão (Jenkins), problemas de ambiente, banco e dúvidas negociais**
+- **Suporte de infra ao time de QAs:** subida e liberação de versão (Jenkins), problemas de ambiente, banco e dúvidas negociais
 - **Scrum:** participo de todos os ritos, do refinamento de HUs à retrospectiva
 - **Treinamento:** cerca de 16 pessoas (QAs e desenvolvedores) na área de qualidade e também negocial do sistema
 
@@ -64,6 +64,13 @@ Analista de testes com 11 anos de experiência, parte em sistemas do setor finan
 </details>
 
 <details open>
+<summary><b>🔹 Banco de Dados</b></summary>
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+</details>
+
+<details open>
 <summary><b>🔹 Servidores de Aplicação</b></summary>
 
 ![JBoss](https://img.shields.io/badge/JBoss-CC0000?style=flat)
@@ -94,12 +101,28 @@ Analista de testes com 11 anos de experiência, parte em sistemas do setor finan
 
 ---
 
+## 🤖 IA no meu dia a dia
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+
+Uso IA no desenvolvimento de um SaaS para clínicas (projeto privado), com processo de QA:
+
+- Auditoria do código antes de propor qualquer correção
+- Validação manual antes de cada commit
+- Correções em etapas pequenas, uma por vez
+- Merge somente com os testes de backend e frontend passando no CI
+
+No mesmo projeto, também contribuo com **visão de produto e design**, propondo melhorias de usabilidade e acessibilidade.
+
+---
+
 ## 📂 Projetos
 
 | Projeto | O que mostra |
 |---|---|
-| [adicionar em breve](LINK) | Automação de testes de API com Cypress |
-| [adicionar em breve](LINK) | Plano e casos de teste de um sistema público |
+| _adicionar em breve_ | Automação de testes de API com Cypress |
+| _adicionar em breve_ | Plano e casos de teste de um sistema público |
 
 ---
 
@@ -109,3 +132,4 @@ Continuar crescendo na trilha de qualidade: mais automação (perfil SDET) e lid
 ## 📫 Contato
 - LinkedIn: https://www.linkedin.com/in/williamrochaqa/
 - E-mail: william.rocha.qa@gmail.com
+- Telefone: 61 99400-1132
